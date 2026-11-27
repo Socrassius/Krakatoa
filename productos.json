@@ -390,9 +390,9 @@
     "brand": "Samsung",
     "name": "Samsung S25 5G",
     "img": "img/productos/samsung-s25-5g-256gb-mvplxb3u.webp",
-    "price": 830,
-    "oldPrice": null,
-    "off": null,
+    "price": 730,
+    "oldPrice": 860,
+    "off": 15,
     "storage": "256GB",
     "specs": [
       "Memoria RAM 12 GB | Procesador Snapdragon 8 Elite",
