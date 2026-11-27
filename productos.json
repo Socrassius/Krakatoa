@@ -455,9 +455,9 @@
     "brand": "Samsung",
     "name": "Samsung S26+",
     "img": "https://cdn.billowshop.com/9ef84dda-32dd-4016-7da3-1c0a824fffb4/img/Producto/2569/Diseno-sin-titulo-2026-03-13T131710-272-69b447470a170-O.png",
-    "price": 1250,
-    "oldPrice": null,
-    "off": null,
+    "price": 1100,
+    "oldPrice": 1220,
+    "off": 10,
     "storage": "256",
     "specs": [
       "Pantalla 6.7 Dynamic AMOLED",
