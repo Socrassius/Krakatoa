@@ -420,6 +420,22 @@
   {
     "cat": "celulares",
     "brand": "Samsung",
+    "name": "Samsung S26",
+    "img": "img/productos/samsung-s26-256gb-mwziqee6.webp",
+    "price": 820,
+    "oldPrice": 910,
+    "off": 10,
+    "storage": "256GB",
+    "specs": [
+      "Pantalla Dynamic LTPO AMOLED 2X 6.3\" | 120Hz | 2600 nits",
+      "Procesador Exynos 2600 (2 nm) | 12 GB RAM | Galaxy AI",
+      "Cámara Triple 50 MP con OIS | Zoom óptico 3x | Video 8K",
+      "Batería 4300 mAh | Diseño compacto 167 g | Resistencia IP68"
+    ]
+  },
+  {
+    "cat": "celulares",
+    "brand": "Samsung",
     "name": "Samsung S26 Ultra",
     "img": "https://tiendaonline.movistar.com.ar/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/s/a/samsung-s26-ultra-white-hero_1.png",
     "price": 1300,
