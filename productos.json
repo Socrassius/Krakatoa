@@ -447,7 +447,8 @@
       "S-Pen Integrado",
       "Cámara 200MP",
       "Batería 5000 mAh"
-    ]
+    ],
+    "hidden": true
   },
   {
     "cat": "celulares",
